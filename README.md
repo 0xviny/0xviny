@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./eu-anime-circular.png" height="180" style="border-radius: 50%;" />
+<h1>Olá, me chamo Vinicius! 👋</h1>
 
 <br/>
 
@@ -35,17 +35,15 @@ val developer = Developer(
     name     = "Vinicius Gabriel",
     username = "@0xviny",
     role     = "Full Stack Developer",
-    location = "Brasil 🇧🇷",
+    location = "Brasil",
     stack    = listOf("PHP", "Kotlin", "Java", "TypeScript"),
     focus    = "Backend · Architecture · System Design",
-    partner  = "Discloud 💚"
 )
 ```
 
 - 🎯 **Missão** — Criar soluções escaláveis, eficientes e bem estruturadas
 - 🏗️ **Arquitetura** — Design patterns, Clean Code e boas práticas
 - 📚 **Aprendizado contínuo** — Sempre explorando novas tecnologias
-- 🤝 **Parceiro oficial** da [Discloud](https://discloud.com)
 - 💡 **Filosofia** — Código limpo, documentação clara e testes confiáveis
 
 ---
